@@ -28,6 +28,9 @@ const buttonEquals = document.querySelector(".buttonEquals")
 
 let digitButtons = [buttonZero, buttonOne, buttonTwo, buttonThree, buttonFour, buttonFive, buttonSix, buttonSeven, buttonEight, buttonNine];
 let digitButtonValues = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
+let keyboardCodes = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9',
+                        '.', '=', '+', '-', '*', '/', 'Backspace', 'Delete'];
+let keyboardButtons = [buttonZero, buttonOne, buttonTwo, buttonThree, buttonFour, buttonFive, buttonSix, buttonSeven, buttonEight, buttonNine, buttonPeriod, buttonEquals, buttonPlus, buttonMinus, buttonMultiply, buttonDivide, buttonBS, buttonCE];
 
 function add(a, b) {
     return a + b
@@ -174,3 +177,17 @@ buttonEquals.addEventListener('click', function() {
         attemptOperation();
     }
 });
+
+keyboardCodes.forEach( function(element, index, array) {
+    document.addEventListener('keydown', function(e) {
+        if (e.key == element) keyboardButtons[index].click();
+    });
+});
+
+// document.addEventListener('keydown', function(e) {
+//     switch (e.key) {
+//         case '0':
+//             buttonZero.click();
+//         case
+//     }
+// });
