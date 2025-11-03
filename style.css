@@ -4,6 +4,21 @@
     box-sizing: border-box;
 }
 
+.header {
+    background-color: darkblue;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header h1, .header h2 {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: antiquewhite;
+    padding: 10px;
+}
+
 body {
     background-color:darkblue;
 }

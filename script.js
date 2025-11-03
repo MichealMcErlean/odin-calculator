@@ -140,6 +140,18 @@ digitButtons.forEach((button, index, arr) => {
     });
 });
 
+buttonPeriod.addEventListener('click', () => {
+    if (screen.textContent.includes('.')) {
+        return;
+    } else if (flagShowingResult) {
+        return;
+    } else if (screen.textContent == '') {
+        return;
+    } else {
+        screen.textContent += '.';
+    }
+});
+
 buttonPlus.addEventListener('click', function() {
     doOperatorClick('+');
 });
