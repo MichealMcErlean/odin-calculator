@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:darkblue;
+}
+
+.main {
+    width: 90%;
+    height: 100vh;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+}
+
+.calculator {
+    width: 400px;
+    height: 600px;
+    background-color: blanchedalmond;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 5px outset black;
+}
+
+.screen {
+    margin:10px;
+    height: 100px;
+    background-color: white;
+    flex-grow: 1;
+}
+ .row1, .row2, .row3, .row4, .row5 {
+    flex-grow: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+ }
+
+ button {
+    flex-grow: 1;
+    align-self: stretch;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 48px;
+    margin: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid blue;
+    background-color: black;
+    color: white;
+ }
+
+ .buttonCE, .buttonBS {
+    font-size: 24px;
+ }
+
+ button:active {
+    background-color: white;
+    color: black;
+ }
+
+ .screen {
+    display:flex;
+    justify-content: flex-end;
+    padding: 10px;
+    align-items: center;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 36px;
+    border: 10px inset black;
+ }
